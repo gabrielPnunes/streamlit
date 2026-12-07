@@ -1,0 +1,28 @@
+.tse-banner {
+  background: #14243B;
+  color: white;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: .9rem;
+  box-shadow: 0 3px 12px #14243b18;
+}
+.tse-banner h1 { color: inherit; font-size: clamp(2rem, 4vw, 2.5rem); margin: 0; padding: 0; }
+.tse-banner p { margin: .4rem 0; font-size: 1.125rem; }
+.tse-banner small { color: #dbe5f3; }
+.stMainBlockContainer { padding-top: 2.6rem; }
+.stMainBlockContainer h2 { font-size: clamp(1.375rem, 3vw, 1.75rem); }
+.stMainBlockContainer h3 { font-size: 1.375rem; }
+.stMetric { background: white; padding: .75rem; border-radius: .65rem; }
+.st-key-candidate_lula, .st-key-candidate_flavio {
+  background: white;
+  box-shadow: 0 2px 7px #14243b12;
+}
+.stMainBlockContainer .stCaption p { color: #64748B; }
+[data-testid="stMetricValue"] { font-size: clamp(1.875rem, 3vw, 2.625rem); }
+[role="tablist"] { overflow-x: auto; }
+[role="tab"] { flex-shrink: 0; }
+@media (max-width: 680px) {
+  .stPlotlyChart:has(.maplibregl-map), .stPlotlyChart:has(.mapboxgl-map) {
+    max-height: 65vh;
+    overflow-y: auto;
+  }
+}
